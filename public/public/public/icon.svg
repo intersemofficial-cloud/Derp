@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#05070d"/>
+  <rect x="96" y="126" width="320" height="260" rx="100" fill="#2563eb"/>
+  <ellipse cx="200" cy="256" rx="28" ry="40" fill="#fff"/>
+  <ellipse cx="312" cy="256" rx="28" ry="40" fill="#fff"/>
+</svg>
